@@ -1,9 +1,50 @@
-# 🚀 AI Developer Portfolio Dashboard
+# 🚀 PERSONAL DEV Portfolio Dashboard
+
+
+![dashaborad](https://github.com/user-attachments/assets/1fd8ab38-c115-4adb-b422-0dc7a9468a57)
+
+
+
+
+
+
 
 A high-performance, full-stack dashboard designed to showcase real-time AI project progress and GitHub metrics. Built for the modern AI Engineer.
 
 ![Dashboard Preview](https://img.shields.io/badge/UI-Midnight%20Dark-emerald) 
 ![Stack](https://img.shields.io/badge/Stack-React%20%7C%20Node.js%20%7C%20Tailwind-blue)
+
+
+
+
+
+
+
+
+
+
+![dashaborad1](https://github.com/user-attachments/assets/b23aa0cd-6e4f-4621-9ac0-b0a7e9b8b8fa)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![dashaborad2](https://github.com/user-attachments/assets/313cc140-5a68-4564-9cb1-22304d55d7fa)
+
+
+
+
 
 ## 🌟 Overview
 This project serves as a live "Home Base" for my AI development journey. It bridges the gap between static resumes and active code by fetching real-time data from the GitHub API and displaying it through a professional, emerald-accented glassmorphic UI.
